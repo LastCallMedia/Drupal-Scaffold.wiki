@@ -12,3 +12,5 @@ As of 4/27/2019, our PHP images were bumped to use NodeJS version 10 (from versi
 The fix for these errors is pretty straightforward:
 1. Make sure you are running on NodeJS v10 (using `nvm` from your host system, or using the newest version of the LastcallMedia/PHP containers).
 2. Try running `yarn upgrade` to regenerate the lockfile. `yarn upgrade` MAY reorder dependencies in `package.json`, which shouldn't be a problem, but you should check `package.json` before committing to be sure that nothing unexpected changed.
+
+The PR to bump `yarn.lock` for the v10 upgrade on this repo can be [seen here](https://github.com/LastCallMedia/Drupal-Scaffold/pull/new/node10-update).
